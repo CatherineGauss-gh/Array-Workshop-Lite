@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="26" viewBox="0 0 121 26" role="img" aria-label="Version 1.0.0">
+  <title>Version 1.0.0</title>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect width="121" height="26" rx="6" fill="#103740"/>
+    <path d="M65 0H115q6 0 6 6v14q0 6-6 6H65Z" fill="#8de6d4"/>
+    <g font-size="12" font-weight="bold" text-anchor="middle">
+      <text x="32.5" y="17.5" fill="#ffffff">Version</text>
+      <text x="93.0" y="17.5" fill="#07333a">1.0.0</text>
+    </g></g>
+</svg>

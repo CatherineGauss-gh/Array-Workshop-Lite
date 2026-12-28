@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="26" viewBox="0 0 194 26" role="img" aria-label="License GPL-3.0-or-later">
+  <title>License GPL-3.0-or-later</title>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect width="194" height="26" rx="6" fill="#103740"/>
+    <path d="M66 0H188q6 0 6 6v14q0 6-6 6H66Z" fill="#c7f5ea"/>
+    <g font-size="12" font-weight="bold" text-anchor="middle">
+      <text x="33.0" y="17.5" fill="#ffffff">License</text>
+      <text x="130.0" y="17.5" fill="#07333a">GPL-3.0-or-later</text>
+    </g></g>
+</svg>
