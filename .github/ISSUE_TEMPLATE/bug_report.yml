@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a problem with Array Workshop Lite.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Please remove private file paths, names and personal details before sharing logs or screenshots.
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version
+      placeholder: "4.2.12"
+    validations:
+      required: true
+  - type: input
+    id: addon
+    attributes:
+      label: Add-on version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11, macOS or Linux distribution and version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the Array type, modifier order and options you used. If possible, start with a new scene or a practice row.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Attach a screenshot or paste the relevant message if available.

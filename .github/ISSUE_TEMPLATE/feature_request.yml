@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest an improvement to Array Workshop Lite.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to model?
+      description: Describe the task and the step that slows you down.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like the tool to work?
+      description: Give a small example of the input and the result you expect.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround
+      description: What do you do today, and where does it fall short?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add a sketch or screenshot if useful. Remove any private information first.
