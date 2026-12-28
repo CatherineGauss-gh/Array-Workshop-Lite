@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "array_workshop_lite"
+version = "1.0.0"
+name = "Array Workshop Lite"
+tagline = "Hide individual array copies and split the rest into objects"
+maintainer = "Array Workshop"
+type = "add-on"
+tags = ["Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths = ["__init__.py", "engine.py", "masks.py", "elements.py", "hud.py", "sidebar.py", "safety.py", "pick_index.py", "node_inputs.py", "picking.py", "preview.py", "LICENSE", "README.md"]
